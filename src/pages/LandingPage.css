@@ -1,0 +1,47 @@
+.landing-page {
+  min-height: 100vh;
+  background-image: url('https://images.unsplash.com/photo-1466781783364-36c955e42a7f?w=1920&h=1080&fit=crop');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.landing-content {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 3rem;
+  border-radius: 10px;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.company-name {
+  font-size: 3rem;
+  color: #2d5016;
+  margin-bottom: 1.5rem;
+}
+
+.company-description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.get-started-btn {
+  display: inline-block;
+  background-color: #2d5016;
+  color: white;
+  padding: 1rem 2.5rem;
+  font-size: 1.2rem;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.get-started-btn:hover {
+  background-color: #3d6b1f;
+}
